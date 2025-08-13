@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Torrent P2P Chat</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <script src="/vendor/p2pt.umd.min.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>Torrent P2P Chat</h1>
+            <div class="status">
+                <span id="trackerStatus">Trackers: 0/0</span>
+                <span id="peerCount">Peers: 0</span>
+            </div>
+        </header>
+
+        <section class="controls">
+            <label>
+                Room
+                <input id="roomInput" placeholder="room id" />
+            </label>
+            <label>
+                Nickname
+                <input id="nameInput" placeholder="your name" />
+            </label>
+            <button id="joinBtn">Join</button>
+            <button id="leaveBtn" disabled>Leave</button>
+            <button id="copyInviteBtn">Copy Invite Link</button>
+            <button id="requestPeersBtn">Request more peers</button>
+        </section>
+
+        <section class="chat">
+            <ul id="messages"></ul>
+            <div class="composer">
+                <input id="messageInput" placeholder="Type a message..." />
+                <button id="sendBtn" disabled>Send</button>
+            </div>
+        </section>
+
+        <footer>
+            <small>Serverless P2P chat via WebTorrent trackers. Your IP may be visible to peers.</small>
+        </footer>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
